@@ -16,7 +16,7 @@ Based in Iraq. I build backend systems for fintech, e-commerce, and education, a
 
 ### Projects
 
-- **[TableKit](https://github.com/maytham553/filament-tablekit)**: an open-source Filament 3/4/5 package that adds saved views, multi-sort, quick filters, and column ordering. It is on Packagist with CI, [docs](https://maytham553.github.io/filament-tablekit/), and a [demo video](https://youtu.be/sZXJRwCzboU).
+- **[TableKit](https://github.com/maytham553/filament-tablekit)**: an open-source Filament 3/4/5 package that adds saved views, multi-sort, quick filters, and column ordering. It is on Packagist, with [docs](https://maytham553.github.io/filament-tablekit/), and a [demo video](https://youtu.be/sZXJRwCzboU).
 - **[Reef](https://iqreef.com/en)** (live, code private): a chalet booking platform I designed, built, and run. It has customer, host, and admin apps, online card deposits, and SMS/WhatsApp OTP login.
 - **[Algaith Store](https://algaithstore.com/ar)** (live, code private): a multi-vendor e-commerce platform I built, with typo-tolerant search and a Filament admin panel.
 - **[git-switcher](https://github.com/maytham553/git-switcher)**: a native macOS menu bar app (Swift) that switches git, SSH, and GitHub CLI identities in one click.
